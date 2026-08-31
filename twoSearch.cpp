@@ -1,4 +1,16 @@
 // Header!
+//***************************************************************************
+//
+// Name: Victoria Torres
+// ZId:  Z2043396 
+// CSCI 330 PE1
+// Assignment: Two Search Algorithms
+//Description: Generates two vectors and compares linear & binary search
+// Due Date
+//I certify that this is my own work and, where appropriate, an extension
+// Of the starter code provided for the assignment.
+//
+//***************************************************************************
 #include "twosearch.h"
 #include <getopt.h>
 #include <algorithm>
@@ -22,7 +34,7 @@ static void usage(const char *a0)
     std::cerr << "    col_width  = printed column value width (default=4)" << std::endl;
     exit(1);
 } // End of usage()
-
+//Initialize vector with random values between lo and hi
 void init_vector(vector<int> &vec, int seed, int lo, int hi)
 {
     srand(seed);
@@ -32,7 +44,7 @@ void init_vector(vector<int> &vec, int seed, int lo, int hi)
         vec[i] = rand() % (hi - lo + 1) + lo;
     }
 }
-
+//Print vector in formatted columns
 void print_vector(const vector<int> &v, int print_cols, int col_width)
 {
     cout << "-------------------------------------------------------------------------------------------------" << endl;
@@ -69,7 +81,7 @@ void sort_vector(vector<int> &v)
 {
     sort(v.begin(), v.end());
 }
-
+// Sort vector in ascending order
 int search_vector(const vector<int> &v1, const vector<int> &v2,
                   bool (*p)(const vector<int> &, int))
 {
@@ -200,3 +212,4 @@ int main(int argc, char **argv)
 
     return 0;
 }
+//End
